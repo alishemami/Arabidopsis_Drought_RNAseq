@@ -1,0 +1,7 @@
+sample,GSM,SRR,genotype,condition,replicate,tissue
+WT_Drought_1,GSM3373992,SRR7779219,Col-0_WT,drought,1,mature_root
+WT_Drought_2,GSM3373993,SRR7779220,Col-0_WT,drought,2,mature_root
+WT_Drought_3,GSM3373994,SRR7779221,Col-0_WT,drought,3,mature_root
+WT_Water_1,GSM3373998,SRR7779225,Col-0_WT,water,1,mature_root
+WT_Water_2,GSM3373999,SRR7779226,Col-0_WT,water,2,mature_root
+WT_Water_3,GSM3374000,SRR7779227,Col-0_WT,water,3,mature_root

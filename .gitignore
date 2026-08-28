@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Python / conda environments
+.venv/
+venv/
+env/
+
+# Raw sequencing data
+raw_data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+alignment/
+*.bam
+*.bai
+*.sam
+
+# Reference files and indexes
+reference/
+
+# Intermediate trimming files
+trimmed/
+
+# Individual QC outputs
+fastqc_analysis/
+qc/
+
+# Temporary files
+*.tmp
+*.temp
+
+# MultiQC intermediate data
+multiqc/multiqc_data/
