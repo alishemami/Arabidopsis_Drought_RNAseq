@@ -18,13 +18,23 @@ The goal was to build and understand a complete RNA-seq workflow, from sequencin
 
 This project is a reanalysis of the published dataset rather than an exact reproduction of the original pipeline.
 
+## Results at a glance
+
+The drought and water samples separated clearly in the PCA and sample-distance analysis.
+
+After filtering, 20,291 genes were tested with DESeq2. Of these, 3,615 had an adjusted p-value below 0.05. Using an additional |log2 fold change| cutoff of 1, I found 877 
+upregulated and 543 downregulated genes.
+
+Known drought-responsive genes such as RD22 and RAB18 showed strong induction under drought. GO enrichment also highlighted processes related to water deprivation and 
+other stress responses.
+
 ## Samples
 
 For this analysis, I used six wild-type (Col-0) Arabidopsis root samples from the published dataset.
 
 Three samples were collected under drought conditions and three were water-treated controls. Each group had three biological replicates.
 
-The sample IDs and accession numbers are listed in `metadata/metadata.csv`.
+The sample IDs and accession numbers are listed in [metadata/metadata.csv](metadata/metadata.csv).
 
 ## Analysis workflow
 
@@ -66,7 +76,7 @@ The FastQC reports did not show a clear quality problem that made trimming neces
 
 This is one difference from the original study, where 5 bases were removed from the 3' end of the reads.
 
-The combined QC report is available in `multiqc/multiqc_report.html`.
+The combined QC report is available in [multiqc/multiqc_report.html](multiqc/multiqc_report.html).
 
 ## Alignment and counting
 
@@ -219,11 +229,11 @@ Raw FASTQ files, BAM files, the reference genome and HISAT2 index files are not 
 
 ## Reproducibility
 
-The main R analysis is contained in `scripts/deseq2_analysis.R`.
+The main R analysis is contained in [scripts/deseq2_analysis.R](scripts/deseq2_analysis.R).
 
 I tested the script from a fresh R session to make sure the analysis could run from beginning to end without relying on objects left in memory from previous sessions.
 
-The R environment and package versions are recorded in `results/sessionInfo.txt`.
+The R environment and package versions are recorded in [results/sessionInfo.txt](results/sessionInfo.txt).
 
 The analysis was run with R 4.5.1 and DESeq2 1.50.2.
 
