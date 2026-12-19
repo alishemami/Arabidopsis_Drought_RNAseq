@@ -44,6 +44,17 @@ Three samples were collected under drought conditions and three were water-treat
 
 The sample names and accession numbers are listed in [metadata/metadata.csv](metadata/metadata.csv).
 
+| Sample | Condition | GEO sample | SRA run |
+| --- | --- | --- | --- |
+| WT_Drought_1 | Drought | GSM3373992 | SRR7779219 |
+| WT_Drought_2 | Drought | GSM3373993 | SRR7779220 |
+| WT_Drought_3 | Drought | GSM3373994 | SRR7779221 |
+| WT_Water_1 | Water | GSM3373998 | SRR7779225 |
+| WT_Water_2 | Water | GSM3373999 | SRR7779226 |
+| WT_Water_3 | Water | GSM3374000 | SRR7779227 |
+
+All six are wild-type Col-0 mature root samples.
+
 ## Analysis workflow
 
 I started by checking the raw sequencing reads with FastQC and summarizing the reports with MultiQC.
@@ -310,3 +321,7 @@ Command-line tool versions and exact reference-source details will also be docum
 Phase 1 focuses on the drought response in wild-type plants.
 
 For Phase 2, I plan to add the BRL3-overexpression samples and move to a more complex design that can test genotype, drought treatment and the genotype-by-treatment interaction.
+
+## License
+
+The code in this repository is available under the [MIT License](LICENSE). The underlying sequencing data are from the original authors (BRL3 study, *Nature Communications*, 2018) and are not covered by this license.
